@@ -54,8 +54,13 @@ python run.py                                              # 3. → answer.csv �
 python run.py --validate                                   # необязательно: метрики из таблицы выше
 ```
 
-Шагу 2 нужен GPU, на Kaggle он идёт 10–15 часов. Если GPU нет, готовые веса лежат в релизе
-репозитория (раздел Releases): скачайте их в `work/sasrec/` и пропустите шаги 1 и 2.
+Шагу 2 нужен GPU, на Kaggle он идёт 10–15 часов. Если GPU нет, готовые веса лежат в
+[релизе v1.0](https://github.com/programpro-ars/avito-task-arsentyev/releases/tag/v1.0): скачайте их в
+`work/sasrec/` и пропустите шаги 1 и 2. Например, так:
+
+```bash
+gh release download v1.0 -R programpro-ars/avito-task-arsentyev -D work/sasrec
+```
 
 Остальное идёт на обычном ноутбуке. На MacBook M2 с 16 ГБ памяти шаг 3 занимает около двух часов,
 на диске нужно около 40 ГБ.
